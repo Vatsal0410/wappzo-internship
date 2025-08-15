@@ -1,0 +1,541 @@
+body {
+  background-color: white;
+  margin: 0;  
+  font-family: "Helvetica Neue", Arial, Helvetica, Geneva, sans-serif;
+}
+a {
+  text-decoration: none;
+  color: #444;
+}
+p {
+  font-size: 15px;
+  line-height: 20px;
+  color: #444;
+}
+h1 {
+  font-size: 32px;
+  color: #444;
+}
+h2 {
+  font-size: 55px;
+  text-transform: uppercase;
+  color: #444;
+}
+h3 {
+  font-size: 30px;
+  text-transform: uppercase;
+  color: #444;
+}
+h4 {
+  font-size: 25px;
+  text-transform: uppercase;
+  color: #444;
+}
+h5 {
+  font-size: 15px;
+  text-transform: uppercase;
+  color: #444;
+}
+.px {
+  padding: 0 200px;
+}
+
+.py {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.header {
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+}
+.header h1 {
+  font-family: Crete Round;
+  font-weight: 300;
+  margin-top: 32px;
+}
+.header .dot {
+  color: #02b8dd;
+}
+.header nav {
+  float: right;
+}
+.header ul li {
+  display: inline-block;
+  margin-top: 30px;
+}
+.header ul li a {
+  display: block;
+  font-weight: bold;
+  font-size: 14px;
+  margin-right: 20px;
+}
+
+.header ul li a:hover {
+  color: #02b8dd;
+  transition: ease-in 0.2s;
+}
+
+.hero {
+  height: 500px;
+  background: url(/assets/images/hero.jpg) no-repeat center;
+  display: flex;
+  justify-content: center;
+  position: relative;
+  flex-direction: column;
+}
+.hero .content {
+  margin: 0;
+  width: 100%;
+  top: 50%;
+  left: 50%;
+  position: absolute;
+  text-align: center;
+  transform: translate(-50%, -50%);
+}
+.hero .content h2 {
+  font-weight: 300;
+}
+strong {
+  font-weight: bold;
+}
+.hero .content a {
+  text-decoration: none;
+  background: #444;
+  border-radius: 3px;
+  color: #fff;
+  padding: 10px 30px;
+  font-size: 16px;
+}
+
+.hero .content a:hover {
+  transition: ease-in 0.2s;
+  color: #444;
+  background-color: white;
+}
+
+.features {
+  max-width: 1300px;
+  margin: auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;  
+  gap: 20px;
+  text-align: center;
+  justify-content: space-between;
+}
+.feature {
+  width: 33%;
+}
+
+.feature p {
+  display: flex;
+}
+
+.fcontainer {
+  margin: auto;
+  background-color: #fafafa;
+}
+.fcontent {
+  max-width: 1300px;
+  margin: auto;
+  text-align: center;
+}
+.fcontent h3 {
+  padding: 10px;
+  display: block;
+  max-width: 100%;
+  margin: 10px 0;
+}
+.fcontent hr {
+  margin-top: 0;
+  border: 2px solid #02b8dd;
+  width: 23%;
+}
+.fcontent p {
+  text-align: center;
+  margin: 20px auto;
+}
+.fcontainer .fcontent img { 
+  width: 100%;
+  height: auto;
+}
+small {
+  font-size: 13px;
+}
+.tcontent {
+  margin: 0 auto;
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scontainer {
+  max-width: 1300px;
+  margin: auto;
+  display: flex;
+  text-align: center;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  gap: 40px;
+}
+
+.card {
+  display: flex;
+  flex-direction: row;
+  background-color: #f5f5f5;
+  overflow: hidden;
+}
+
+.card img {
+  object-fit: cover;
+  width: 50%;
+  height: auto;
+  object-position: 90% 100%;
+}
+
+.card .tcontent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 50%;
+  box-sizing: border-box;
+}
+
+.card .tcontent h4 {
+  text-align: center;
+  box-sizing: border-box;
+  margin: 30px 0;
+  padding: 5px;
+  color: #444;
+}
+
+.card .tcontent hr {
+  margin-top: 0;
+  border: 2px solid #02b8dd;
+  width: 50%;
+}
+
+.card .tcontent p {
+  color: #444;
+  white-space: pre-line;
+  padding: 5px 15px;
+}
+
+.card .tcontent a {
+  color: #02b8dd;
+  padding: 5px 15px;
+  border: 2px solid #02b8dd;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.card a:hover {
+  transition: ease-in 0.2s;
+  color: white;
+  background-color: #02b8dd;
+}
+
+.bottom {
+  display: flex;
+  text-align: center;
+}
+.bottom .wrapper {
+  margin: 0;
+  max-width: 1300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.bottom .wrapper h3 {
+  margin: 10px 0 0 0;
+  max-width: 100%;
+  display: block;
+  padding: 10px;
+}
+.bottom .wrapper hr {
+  margin-top: 0;
+  border: 2px solid #02b8dd;
+  width: 22%;
+}
+.bottom .wrapper a {
+  padding: 10px 25px;
+  margin: 40px auto;
+  border: 2px solid #02b8dd;
+  color: #02b8dd;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.bottom .wrapper a:hover {
+  transition: ease-in 0.2s;
+  color: white;
+  background-color: #02b8dd;
+}
+
+.footer {
+  margin: auto;
+  background-color: #fafafa;
+}
+
+.footer .wrapper {
+  max-width: 1300px;
+  margin: auto;
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  justify-content: space-between;
+}
+
+.copyrights {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  max-width: 100%;
+  float: left;
+}
+
+.copyrights p {
+  font-size: 16px;
+}
+
+.copyrights p a {
+  color: #02b8dd;
+  border-bottom: 1px solid #02b8dd;
+}
+.links {
+  display: flex;
+  max-width: 100%;
+  float: right;
+}
+.links ul {
+  margin: 0;
+  max-width: 100%;
+  float: left;
+}
+.links ul li {
+  padding: 5px 0;
+  list-style-type: none;
+}
+.links ul li a {
+  font-size: 14px;
+  color: #444;
+}
+.links ul li h5 {
+  color: #444;
+  margin: 16px 0;
+}
+
+.header .icon {
+  display: none;
+}
+
+@media screen and (max-width: 1024px) {
+  .px {
+    padding: 0 90px;
+  }
+  .py {
+    margin-top: 60px;
+    margin-bottom: 60px;
+  }
+}
+
+@media screen and (max-width: 967px) {
+  .features {
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+  .feature {
+    width: 48%;
+  }
+}
+
+@media screen and (max-width: 873px) {
+  .header .icon {
+    display: block;
+  }
+  .header nav ul li a {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  p {
+    font-size: 13px;
+    line-height: 15px;
+  }
+  h2 {
+    font-size: 45px;
+  }
+  h3 {
+    font-size: 28px;
+  }
+  .px {
+    padding: 0 100px;
+  }
+  .py {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .hero .content a {
+    padding: 8px 20px;
+    font-size: 14px;
+  }
+
+  .features {
+    flex-wrap: wrap;
+  }
+
+  .feature p {
+    font-size: 15px;
+  }
+
+  .fcontent h3 {
+    margin: 5px 0;
+  }
+  .fcontent hr {
+    width: 34%;
+  }
+
+  .fcontent p {
+    padding: 0 30px;
+    padding: 0;
+    margin-bottom: 20px;
+  }
+
+  .scontainer {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card img {
+    object-position: 100% 100%;
+  }
+
+  .card .tcontent h4 {
+    padding-bottom: 0;
+    margin: 15px 0;
+  }
+
+  .card .tcontent hr {
+    width: 68%;
+  }
+
+  .card .tcontent a {
+    font-size: 13px;
+  }
+
+  .bottom .wrapper a {
+    padding: 8px 20px;
+    font-size: 13px;
+  }
+  .bottom .wrapper hr {
+    width: 25%;
+  }
+  .footer .wrapper {
+    align-items: center;
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .copyrights {
+    text-align: center;
+  }
+  .copyrights p {
+    font-size: 14px;
+  }
+  .footer .wrapper .links {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer .wrapper .links ul {
+    padding: 0;
+    width: 100%;
+  }  
+}
+
+@media screen and (max-width: 600px) {
+  .feature {
+    width: 60%;
+  }
+}
+
+@media screen and (max-width: 426px) {
+  .hero {
+    height: 300px;
+    background-position: 50% 71%;
+  }
+  h2 {
+    font-size: 25px;
+  }
+  h3 {
+    font-size: 23px;
+  }
+  h4 {
+    font-size: 18px;
+  }
+  h5 {
+    font-size: 13px;
+  }
+  p {
+    font-size: 12px;
+  }
+  .px {
+    padding: 0 30px;
+  }
+  .py {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+  .hero .content a {
+    padding: 5px 10px;
+    font-size: 11px;
+  }
+
+  .features {
+    flex-direction: column;
+  }
+  .features .feature {
+    width: 80%;
+  }
+
+  .feature img {
+    width: 25%;
+  }
+
+  .feature h4 {
+    margin: 15px;
+  }
+  .fcontent hr {
+    width: 50%;
+  }
+
+  .scontainer .card {
+    padding: 0;
+    align-items: center;
+    flex-direction: column;
+  }
+  .scontainer .card .tcontent {
+    margin: 0;
+    width: 100%;
+  }
+
+  .card .tcontent hr {
+    width: 45%;
+  }
+
+  .card img {
+    margin: 0 auto;
+    width: 100%;
+  }
+  .footer .wrapper {
+    gap: 20px;
+  }
+}
