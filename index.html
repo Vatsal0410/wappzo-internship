@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cookpedia</title>
+
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css">
+    
+  </head>
+  <body
+    class="text-white-50">
+    <div style="background-color: #2d5a47" class="px-4 px-md-5">
+
+      <nav class="navbar d-flex justify-content-between flex-row navbar-expand-md navbar-dark py-3">
+        
+          <a class="navbar-brand fs-5 display-3 text-white d-flex align-items-center" href="#">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chef-hat me-2"><path d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"/><path d="M6 17h12" /></svg>
+            Cookpedia
+          </a>
+
+          <button
+            class="navbar-toggler border-0"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-auto d-flex text-start ">
+              <li class="nav-item">
+                <a class="nav-link text-white fw-light px-4 fs-6" href="#">
+                  Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white fw-light px-4 fs-6" href="#"
+                  >Recipes</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white fw-light px-4 fs-6" href="#"
+                  >About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white fw-light px-4 fs-6" href="#"
+                  >Contact</a>
+              </li>
+              <li class="nav-item d-block d-md-none">
+                <a class="nav-link text-white fw-light px-4 fs-6" href="#"
+                  ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#ffffff"
+                stroke-width="1"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-user-round"
+              >
+                <circle cx="12" cy="8" r="5" />
+                <path d="M20 21a8 8 0 0 0-16 0" />
+              </svg></a>
+              </li>
+              <li class="nav-item d-block d-md-none">
+                <a class="nav-link text-white fw-light px-4 fs-6" href="#"
+                  ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#ffffff"
+                stroke-width="1"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-search"
+              >
+                <path d="m21 21-4.34-4.34" />
+                <circle cx="11" cy="11" r="8" />
+              </svg></a>
+              </li>
+              
+            </ul>
+          </div>
+
+
+
+          <div class="d-flex align-items-center d-md-block d-none">
+            <button class="btn btn-link text-white p-2 me-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#ffffff"
+                stroke-width="1"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-search"
+              >
+                <path d="m21 21-4.34-4.34" />
+                <circle cx="11" cy="11" r="8" />
+              </svg>
+            </button>
+
+            <button class="btn btn-link text-white p-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#ffffff"
+                stroke-width="1"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-user-round"
+              >
+                <circle cx="12" cy="8" r="5" />
+                <path d="M20 21a8 8 0 0 0-16 0" />
+              </svg>
+            </button>
+          </div>
+          
+          
+        
+      </nav>
+
+      <div class="mx-0 py-5 px-0">
+        <div class="row gap-md-0 gap-5">
+          <div class="col-12 col-md-6 pe-lg-5">
+            <h1 class="text-white display-4 fw-medium mb-4">
+              The Easiest Way To Make Your Favorite Meal
+            </h1>
+            <p class="text-white fs-5 mb-4">
+              Discover 1000+ recipes for your meal and the most convenient way
+              to find the easiest way to cook.
+            </p>
+            <button
+              class="btn btn-success btn-lg px-3 py-2 fw-normal fs-6 rounded-3"
+            >
+              Explore Recipes
+            </button>
+          </div>
+          <div class="col-md-6 text-md-end align-content-md-center text-center">
+            <img
+              src="/assets/images/image1-1.jpg"
+              alt="Main dish"
+              class="rounded-circle shadow-lg w-75"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="p-4 p-md-5" style="background-color: #f7f7f7">
+      <div class="d-flex gap-sm-0 gap-2 justify-content-between align-items-center mb-5 row">
+        <div class="col-sm-8">
+          <h2 class="fw-semibold fs-sm-1 fs-2 mb-2 text-dark">
+            Popular Recipes Of The Week
+          </h2>
+          <p class="text-muted fs-6 mb-0">
+            Our most popular recipes of this week
+          </p>
+        </div>
+        <div class="col-sm-4 text-sm-end">
+            <a href="#" class="text-success text-decoration-none fw-semibold fs-6">See all</a>
+        </div>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-12 col-md-4 mb-3 text-center text-sm-start ">
+          <div class="card border-0 h-100">
+            <div class="card-body p-3" style="background-color: #f7f7f7">
+              <img
+                src="/assets/images/image2-1.jpg"
+                alt="Salmon Salad"
+                class="card-img-top mb-3 rounded-3 object-fit-cover"
+                style="height: 200px"
+              />
+              <h5 class="card-title mb-1 text-dark fw-semibold">
+                Salmon Salad
+              </h5>
+              <p class="text-secondary mb-0 small">By Caitlin Leah</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4 mb-3 text-center text-sm-start">
+          <div class="card border-0 h-100">
+            <div class="card-body p-3" style="background-color: #f7f7f7">
+              <img
+                src="/assets/images/image2-2.jpg"
+                alt="Ice Matcha Latte"
+                class="card-img-top mb-3 rounded-3 object-fit-cover"
+                style="height: 200px"
+              />
+              <h5 class="card-title mb-1 text-dark fw-semibold">
+                Ice Matcha Latte
+              </h5>
+              <p class="text-secondary mb-0 small">By Zoey Ressey</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4 mb-3 text-center text-sm-start">
+          <div class="card border-0 h-100">
+            <div class="card-body p-3" style="background-color: #f7f7f7">
+              <img
+                src="/assets/images/image2-3.jpg"
+                alt="Avocado Toast"
+                class="card-img-top mb-3 rounded-3 object-fit-cover"
+                style="height: 200px"
+              />
+              <h5 class="card-title mb-1 text-dark fw-semibold">
+                Avocado Toast
+              </h5>
+              <p class="text-secondary mb-0 small">By Mark Thompson</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4 mb-3 text-center text-sm-start">
+          <div class="card border-0 h-100">
+            <div class="card-body p-3" style="background-color: #f7f7f7">
+              <img
+                src="/assets/images/image2-4.jpg"
+                alt="Easy Mojitos"
+                class="card-img-top mb-3 rounded-3 object-fit-cover"
+                style="height: 200px"
+              />
+              <h5 class="card-title mb-1 text-dark fw-semibold">
+                Easy Mojitos
+              </h5>
+              <p class="text-secondary mb-0 small">By David Charles</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4 mb-3 text-center text-sm-start">
+          <div class="card border-0 h-100">
+            <div class="card-body p-3" style="background-color: #f7f7f7">
+              <img
+                src="/assets/images/image2-5.png"
+                alt="Fluffy Pancake"
+                class="card-img-top mb-3 rounded-3 object-fit-cover"
+                style="height: 200px"
+              />
+              <h5 class="card-title mb-1 text-dark fw-semibold">
+                Fluffy Pancake
+              </h5>
+              <p class="text-secondary mb-0 small">By Anh Yumi</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4 mb-3 text-center text-sm-start">
+          <div class="card border-0 h-100">
+            <div class="card-body p-3" style="background-color: #f7f7f7">
+              <img
+                src="/assets/images/image2-6.jpg"
+                alt="Pineapple Guacamole"
+                class="card-img-top mb-3 rounded-3 object-fit-cover"
+                style="height: 200px"
+              />
+              <h5 class="card-title mb-1 text-dark fw-semibold">
+                Pineapple Guacamole
+              </h5>
+              <p class="text-secondary mb-0 small">By Cara Moore</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="p-0 position-relative w-100">
+      <img
+        src="/assets/images/image3.jpg"
+        alt="Breakfast Foods"
+        class="w-100 d-block"
+        style="height: 400px; object-fit: cover"
+      />
+      <div
+        class="position-absolute bg-white text-dark p-4 m-4 rounded-3 shadow"
+        style="
+          right: 10%;
+          top: 50%;
+          transform: translateY(-50%);
+          max-width: 350px;
+        "
+      >
+        <h3 class="fs-4 fw-bold mb-1">50+ Breakfast Recipes That</h3>
+        <h3 class="fs-4 fw-bold mb-3">Very Quick And Easy</h3>
+        <p class="fs-6 text-secondary mb-0">
+          Find the perfect food ideas to start your day with the quick and
+          easiest way.
+        </p>
+      </div>
+    </div>
+
+    <div class="p-4 p-md-5" style="background-color: #f7f7f7">
+      <h2 class="fw-semibold fs-sm-1 fs-2 mb-2 text-dark text-center py-4">
+        Fresh From Our Community
+      </h2>
+
+      <div class="row g-4 mb-4">
+        <div class="col-lg-6">
+          <div class="card shadow-sm border-0 rounded-4 h-100">
+            <div class="card-body p-4">
+              <div class="d-flex align-items-center mb-3">
+                <img
+                  src="assets/images/r2-1.png"
+                  class="rounded-circle me-3"
+                  alt="User"
+                  height="45"
+                  width="45"
+                />
+                <div>
+                  <h6 class="mb-1 fw-bold text-warning">Feta Avocado Toast</h6>
+                  <small class="text-muted">Lee Soen</small>
+                </div>
+              </div>
+              <div class="mb-3 text-warning">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star-half-stroke"></i>
+              </div>
+              <p class="card-text mb-3">
+                It's my favorite avocado toast recipe! Also I added some
+                blueberry on top and it tasted really good, I would definitely
+                make it again!
+              </p>
+              <img
+                src="/assets/images/image4-1.jpg"
+                class="w-100 rounded-3 mb-3"
+                alt="Recipe Image"
+                style="height: 200px; object-fit: cover"
+              />
+              <div class="d-flex align-items-center gap-4">
+                <div class="d-flex align-items-center gap-2">
+                  <i class="fa-regular fa-thumbs-up text-muted"></i>
+                  <span class="text-muted small">Like</span>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <i class="fa-solid fa-share-nodes text-muted"></i>
+                  <span class="text-muted small">Share</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card shadow-sm border-0 rounded-4 h-100">
+            <div class="card-body p-4">
+              <div class="d-flex align-items-center mb-3">
+                <img
+                  src="assets/images/r2-2.jpg"
+                  class="rounded-circle me-3"
+                  alt="User"
+                  height="45"
+                  width="45"
+                />
+                <div>
+                  <h6 class="mb-1 fw-bold text-warning">
+                    Grilled Salmon With Pesto Sauce
+                  </h6>
+                  <small class="text-muted">Anne Henderson</small>
+                </div>
+              </div>
+              <div class="mb-3 text-warning">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="card-text mb-3">
+                This recipe is so easy to make. I tried it before Christmas and
+                it was so good I served it for dinner. Highly recommend it!
+              </p>
+              <img
+                src="/assets/images/image4-2.png"
+                class="w-100 rounded-3 mb-3"
+                alt="Recipe Image"
+                style="height: 200px; object-fit: cover"
+              />
+              <div class="d-flex align-items-center gap-4">
+                <div class="d-flex align-items-center gap-2">
+                  <i class="fa-solid fa-thumbs-up" style="color: #0b9a61"></i>
+                  <span class="text-dark fw-medium small">17</span>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <i class="fa-solid fa-share-nodes text-muted"></i>
+                  <span class="text-muted small">Share</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4 mb-5">
+        <div class="col-lg-6">
+          <div class="card shadow-sm border-0 rounded-4 h-100">
+            <div class="card-body p-4">
+              <div class="d-flex align-items-center mb-3">
+                <img
+                  src="assets/images/r2-3.png"
+                  class="rounded-circle me-3"
+                  alt="User"
+                  height="45"
+                  width="45"
+                />
+                <div>
+                  <h6 class="mb-1 fw-bold text-warning">
+                    Creamy Tomato Lasagna
+                  </h6>
+                  <small class="text-muted">Katy Howard</small>
+                </div>
+              </div>
+              <div class="mb-3 text-warning">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="card-text mb-3">
+                The family loved this recipe! Next time I might chop up some
+                extra veggies to make it more rounded.
+              </p>
+              <img
+                src="/assets/images/image4-3.jpg"
+                class="w-100 rounded-3 mb-3"
+                alt="Recipe Image"
+                style="height: 200px; object-fit: cover"
+              />
+              <div class="d-flex align-items-center gap-4">
+                <div class="d-flex align-items-center gap-2">
+                  <i class="fa-regular fa-thumbs-up text-muted"></i>
+                  <span class="text-dark fw-medium small">5</span>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <i class="fa-solid fa-share-nodes text-muted"></i>
+                  <span class="text-muted small">Share</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card shadow-sm border-0 rounded-4 h-100">
+            <div class="card-body p-4">
+              <div class="d-flex align-items-center mb-3">
+                <img
+                  src="assets/images/r2-4.jpg"
+                  class="rounded-circle me-3"
+                  alt="User"
+                  height="45"
+                  width="45"
+                />
+                <div>
+                  <h6 class="mb-1 fw-bold text-warning">
+                    Berries Overnight Oats
+                  </h6>
+                  <small class="text-muted">Hannah Lewis</small>
+                </div>
+              </div>
+              <div class="mb-3 text-warning">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-regular fa-star-half-stroke"></i>
+              </div>
+              <p class="card-text mb-3">
+                Great and delicious recipe. I used greek yogurt and a scoop of
+                protein powder—it's now my daily breakfast!
+              </p>
+              <img
+                src="/assets/images/image4-4.jpg"
+                class="w-100 rounded-3 mb-3"
+                alt="Recipe Image"
+                style="height: 200px; object-fit: cover"
+              />
+              <div class="d-flex align-items-center gap-4">
+                <div class="d-flex align-items-center gap-2">
+                  <i class="fa-regular fa-thumbs-up text-muted"></i>
+                  <span class="text-dark fw-medium small">2</span>
+                </div>
+                <div class="d-flex align-items-center gap-2">
+                  <i class="fa-solid fa-share-nodes text-muted"></i>
+                  <span class="text-muted small">Share</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="d-flex align-items-center gap-3 py-5">
+        <span class="fw-normal text-black">01/08</span>
+        <div class="progress flex-grow-1" style="height: 5px">
+          <div
+            class="progress-bar bg-success"
+            role="progressbar"
+            style="width: 20%"
+            aria-valuenow="20"
+            aria-valuemin="0"
+            aria-valuemax="100"
+          ></div>
+        </div>
+        <div class="gap-1">
+          <div class="btn text-secondary rounded-circle">
+            <i class="fa-solid fa-arrow-left"></i>
+          </div>
+          <div class="btn btn-success rounded-circle">
+            <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-fluid d-flex flex-wrap m-0 row p-4 p-md-5" style="background-color: #2d5a47">
+      
+        <div class="col-lg-5 col-md-12 mb-4 mb-lg-0 text-lg-start text-center">
+          
+            <div
+              class="text-white fw-normal mb-4 fs-4 d-flex justify-content-lg-start justify-content-center"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#ffffff"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-chef-hat me-2"
+              >
+                <path
+                  d="M17 21a1 1 0 0 0 1-1v-5.35c0-.457.316-.844.727-1.041a4 4 0 0 0-2.134-7.589 5 5 0 0 0-9.186 0 4 4 0 0 0-2.134 7.588c.411.198.727.585.727 1.041V20a1 1 0 0 0 1 1Z"
+                />
+                <path d="M6 17h12" />
+              </svg>
+              <h5>Cookpedia</h5>
+            </div>
+            <p
+              class="text-white-50 mb-0 w-100 fs-6">
+              Discover 1000+ recipes in your hand with the best recipe. Help you
+              to find the easiest way to cook.
+            </p>
+          
+        </div>
+
+        <div class="col-lg-7 col-md-12">
+          <div class="mb-5">
+            <h5 class="text-white fw-normal mb-4 fs-5">
+              Sign up for our newsletter
+            </h5>
+            <div class="d-flex">
+              <input
+                type="email"
+                class="form-control me-3 bg-transparent text-white-50 border-0 border-bottom rounded-0 px-0 py-2"
+                placeholder="Your email address"
+                style="
+                  border-bottom: 1px solid rgba(255, 255, 255, 0.5) !important;
+                  box-shadow: none;
+                "
+              />
+              <button
+                class="btn px-md-4 py-md-2 btn-success fw-semibold text-white"
+              >
+                Submit
+              </button>
+            </div>
+          </div>
+
+          <div class="row align-items-start text-center ">
+            <div class="col-md-4 mb-4 mb-md-0">
+              <h6 class="text-white fw-normal mb-3 fs-6">Menu</h6>
+              <ul class="list-unstyled">
+                <li class="mb-2">
+                  <a
+                    href="#"
+                    class="text-white-50 text-decoration-none fs-6"
+                    >Home</a
+                  >
+                </li>
+                <li class="mb-2">
+                  <a
+                    href="#"
+                    class="text-white-50 text-decoration-none fs-6"
+                    >Recipes</a
+                  >
+                </li>
+                <li class="mb-2">
+                  <a
+                    href="#"
+                    class="text-white-50 text-decoration-none fs-6"
+                    >Articles</a
+                  >
+                </li>
+                <li class="mb-2">
+                  <a
+                    href="#"
+                    class="text-white-50 text-decoration-none fs-6"
+                    >About Us</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <div class="col-md-4 mb-4 mb-md-0">
+              <h6 class="text-white fw-normal mb-3 fs-6">Help</h6>
+              <ul class="list-unstyled">
+                <li class="mb-2">
+                  <a
+                    href="#"
+                    class="text-white-50 text-decoration-none fs-6"
+                    >Privacy and Policy</a
+                  >
+                </li>
+                <li class="mb-2">
+                  <a
+                    href="#"
+                    class="text-white-50 text-decoration-none fs-6"
+                    >Term of Use</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <div class="col-md-4">
+              <h6 class="text-white fw-normal mb-3 fs-6">Social</h6>
+              <ul class="list-unstyled">
+                <li class="mb-2">
+                  <a
+                    href="#"
+                    class="text-white-50 text-decoration-none fs-6"
+                    >Facebook</a
+                  >
+                </li>
+                <li class="mb-2">
+                  <a
+                    href="#"
+                    class="text-white-50 text-decoration-none fs-6"
+                    >Instagram</a
+                  >
+                </li>
+                <li class="mb-2">
+                  <a
+                    href="#"
+                    class="text-white-50 text-decoration-none fs-6"
+                    >Twitter</a
+                  >
+                </li>
+                <li class="mb-2">
+                  <a
+                    href="#"
+                    class="text-white-50 text-decoration-none fs-6"
+                    >Youtube</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

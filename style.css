@@ -1,0 +1,10 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #eeeeee;
+}
+.form-control::placeholder {
+  color: #6c757d;
+}
+@media screen and (max-width: 425px) {
+    
+}
